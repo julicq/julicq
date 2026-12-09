@@ -116,6 +116,10 @@ drwxr-xr-x  screenplay.tech       # FastAPI narrative-structure analyzer for scr
 drwxr-xr-x  client-day            # Pre-sales CRM · FastAPI + SwiftUI/SwiftData iOS client
 drwxr-xr-x  immersa-lang          # Language-learning platform · web + native iOS
 drwxr-xr-x  moral-cut             # Next.js editorial product
+drwxr-xr-x  shopenhour            # WooCommerce stores open to AI shopping agents over MCP · open beta
+drwxr-xr-x  hush                  # Cozy lights-out puzzle for iPhone + iPad · in testing
+drwxr-xr-x  dead-air              # Seven-night audio mystery on a radio scanner · iOS · in testing
+drwxr-xr-x  belfry                # Calm change-ringing puzzle for iPhone + iPad · in testing
 -rw-r--r--  more...               # plenty more in the oven
 ```
 
@@ -169,7 +173,9 @@ julicq@github:~$ tail -f ./now.log
 ```text
 [INFO ] building agentic workflows for audit, sales and education verticals
 [INFO ] wiring MCP servers + custom tools into Pulsoric and internal stacks
+[INFO ] running the Shopenhour open beta: AI shopping agents ordering from WooCommerce stores
 [INFO ] shipping iOS apps with SwiftUI + SwiftData
+[INFO ] testing three iOS games before the App Store: Hush, Dead Air, Belfry
 [INFO ] deploying FastAPI services to bare-metal Ubuntu boxes
 [INFO ] obsessed with prompt caching, agent loops and tool-use ergonomics
 [INFO ] open to interesting AI / agentic / iOS collaborations
