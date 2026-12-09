@@ -76,17 +76,35 @@ julicq@github:~$ curl -s https://pijeon.dev | less
    Relay          control plane for an agent you already run:
                   keys, a pause switch, citations from your files
                   and a log that lasts. HTTP / MCP, no chat.
+   Odgovor        one line of HTML puts an assistant on a small
+                  business site. No match on the site, no model
+                  call: it hands off to a person. Pro versions
+                  for large document libraries, cloud or on-prem.
    Autopilot      task in, checked Change out. The model writes
                   the code; tests, an independent review and a
-                  security audit decide. Runs inside your network.
-   Odgovor        one line of HTML puts an assistant on a small
-                  business site. Answers from the site, hands off
-                  to a person when the site does not say.
+                  security audit decide, a person has the last
+                  word. Runs inside your network.
+   Shopenhour     opens a WooCommerce store to AI shopping agents
+                  over MCP: live catalog, stock and orders. The
+                  money stays at the store's checkout. Open beta.
    Custos™        independent mark for AI used in schools: a named
                   product, at a named version, public methodology.
+
+   GAMEDEV        iPhone + iPad · in testing, coming to App Store
+   Hush           cozy lights-out puzzle: a little ghost can only
+                  fall asleep when the whole house is dark
+   Dead Air       audio mystery in seven nights, played on an old
+                  radio scanner. Exam mode for English listening
+   Belfry         calm change-ringing puzzle: swap the bells, ring
+                  each new row, wake the town below
+
+   NOTES          one note a week on agents, retrieval and code
+                  pipelines, in English and Serbian
 ```
 
 [![pijeon.dev](https://img.shields.io/badge/-pijeon.dev_%E2%86%92-00ff00?style=for-the-badge&logo=googlechrome&logoColor=00ff00&labelColor=000000)](https://pijeon.dev)
+[![shopenhour.com](https://img.shields.io/badge/-shopenhour.com_%E2%86%92-00ff00?style=for-the-badge&logo=modelcontextprotocol&logoColor=00ff00&labelColor=000000)](https://shopenhour.com)
+[![notes](https://img.shields.io/badge/-notes_%E2%86%92-00ff00?style=for-the-badge&logo=rss&logoColor=00ff00&labelColor=000000)](https://pijeon.dev/notes/)
 
 ```bash
 julicq@github:~$ ls -la ./current-projects/
